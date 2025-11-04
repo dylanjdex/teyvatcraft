@@ -1,0 +1,13 @@
+{
+  "itemGroup.teyvat": "Example Mod Tab",
+  "block.teyvat.example_block": "Example Block",
+  "item.teyvat.example_item": "Example Item",
+
+  "teyvat.configuration.title": "TeyvatCraft Configs",
+  "teyvat.configuration.section.teyvat.common.toml": "TeyvatCraft Configs",
+  "teyvat.configuration.section.teyvat.common.toml.title": "TeyvatCraft Configs",
+  "teyvat.configuration.items": "Item List",
+  "teyvat.configuration.logDirtBlock": "Log Dirt Block",
+  "teyvat.configuration.magicNumberIntroduction": "Magic Number Text",
+  "teyvat.configuration.magicNumber": "Magic Number"
+}
