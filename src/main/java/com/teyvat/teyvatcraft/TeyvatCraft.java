@@ -45,6 +45,8 @@ public class TeyvatCraft {
     // Create a Deferred Register to hold CreativeModeTabs which will all be registered under the "teyvat" namespace
     public static final DeferredRegister<CreativeModeTab> CREATIVE_MODE_TABS = DeferredRegister.create(Registries.CREATIVE_MODE_TAB, MODID);
 
+
+
     // Creates a new Block with the id "teyvat:example_block", combining the namespace and path
     public static final DeferredBlock<Block> EXAMPLE_BLOCK = BLOCKS.registerSimpleBlock("example_block", BlockBehaviour.Properties.of().mapColor(MapColor.STONE));
     // Creates a new BlockItem with the id "teyvat:example_block", combining the namespace and path
